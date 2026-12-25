@@ -13,6 +13,7 @@
 </div>
 
 <div align="center">
+  <a href="#패치-주요-내용">패치 내용</a> &middot;
   <a href="#다운로드">다운로드</a> &middot;
   <a href="#사용-방법">사용 방법</a> &middot;
   <a href="#런처-주요-기능">런처 주요 기능</a> &middot;
@@ -27,6 +28,16 @@
 > [!IMPORTANT]
 > 이 저장소는 게임 본편이나 원본 게임 리소스를 포함하지 않습니다. 사용자가 보유한 Steam 버전 게임에 적용해야 합니다.
 
+## 패치 주요 내용
+
+| 영역 | 적용 내용 |
+| --- | --- |
+| 스토리 및 시스템 번역 | 본편 서장~7장·배드엔딩·외전·NPC·전투 튜토리얼 대사와 스킬·무기·방어구·도구·보석·UI 텍스트를 한국어로 번역하고 인물명·지명·용어 표기와 줄바꿈을 정비했습니다. |
+| 그래픽 한글화 | 전 직업 스킬트리 18종, 전투 메뉴 탭 3종, 챕터·확장팩 장 시작 제목 이미지를 한국어로 교체했습니다. |
+| 전용 한글 폰트 및 화면 보정 | 18px 전용 한글 폰트를 적용하고, 4K 고DPI와 창모드·전체 창모드에서 글자 경계 깨짐과 화면 흐림을 개선했습니다. |
+| 실행·조작 편의 기능 | 전체 창모드(fit·integer)·정수배 창모드·독점 전체화면 설정, 텐키리스 키보드 카메라 조작, `/` 키 1회 자동 행동, 경량 `WindConfig.exe`를 제공합니다. |
+| 세이브 호환 및 안전 복원 | 차이 패치만 적용하며, 구버전 세이브 자동 검사·복구와 런처의 `원본 복원`으로 패치 전 상태로 되돌릴 수 있습니다. |
+
 ## 다운로드
 
 | 항목 | 내용 |
@@ -36,7 +47,8 @@
 | 파일 크기 | `61,211,875` bytes |
 | SHA-256 | `3E5057F26EEE77286FBE7FD8EF94E21F2FE7F8594E6A0A405DDBC93C4EA54783` |
 | 체크섬 파일 | [`SHA256SUMS.txt`](SHA256SUMS.txt) |
-| 주요 변경사항 | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
+| 최신 변경사항 | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
+| 누적 변경 이력 | [`CHANGELOG.md`](CHANGELOG.md) |
 
 > 변경 비교 기준은 게시 시점의 직전 latest 안정판 `20261225-v4-release`입니다.
 
@@ -134,7 +146,7 @@
 
 - 버그 제보, 개선 의견, 저작권 관련 사항은 GitHub Issue를 통해 문의 주시면 대응하겠습니다. 그 외 공식 채널은 준비 중입니다.
 
-[release-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf3-kr-release?style=flat-square&color=5B5BD6
+[release-shield]: https://img.shields.io/badge/release-20261225--v5--release-5B5BD6?style=flat-square
 [release-url]: https://github.com/Team-JHF-Patch/wf3-kr-release/releases
 [platform-shield]: https://img.shields.io/badge/Windows_%C2%B7_Steam-WF3-1F2937?style=flat-square
 [repo-url]: https://github.com/Team-JHF-Patch/wf3-kr-release
