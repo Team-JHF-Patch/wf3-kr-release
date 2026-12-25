@@ -1,17 +1,42 @@
-# Wind Fantasy 3 한국어 패치
+<div align="center">
+  <h1>Wind Fantasy 3 한국어 패치</h1>
+  <p>Wind Fantasy 3 비공식 한국어 패치를 배포하는 저장소입니다.</p>
+</div>
 
-Wind Fantasy 3 비공식 한국어 패치 배포를 위한 저장소입니다.
+<div align="center">
 
-이 저장소는 게임 본편이나 원본 게임 리소스를 포함하지 않습니다. 사용자가 보유한 Steam 버전 게임 위에 적용하여야 합니다.
+[![릴리스][release-shield]][release-url]
+[![플랫폼][platform-shield]][repo-url]
+[![변경사항][notes-shield]][notes-url]
+[![문의][issues-shield]][issues-url]
+
+</div>
+
+<div align="center">
+  <a href="#다운로드">다운로드</a> &middot;
+  <a href="#사용-방법">사용 방법</a> &middot;
+  <a href="#런처-주요-기능">런처 주요 기능</a> &middot;
+  <a href="#사용-전-주의사항">주의사항</a> &middot;
+  <a href="#포함하지-않는-것">포함하지 않는 것</a> &middot;
+  <a href="#라이선스와-권리-고지">라이선스</a> &middot;
+  <a href="#contact">Contact</a>
+</div>
+
+---
+
+> [!IMPORTANT]
+> 이 저장소는 게임 본편이나 원본 게임 리소스를 포함하지 않습니다. 사용자가 보유한 Steam 버전 게임에 적용해야 합니다.
 
 ## 다운로드
 
-- 안정화 release: `20261225-v5-release` [다운로드](https://github.com/Team-JHF-Patch/wf3-kr-release/releases/download/20261225-v5-release/wind3-korean-patch-20261225-v5-release.zip)
-- 배포 파일: `wind3-korean-patch-20261225-v5-release.zip`
-- SHA-256: `3E5057F26EEE77286FBE7FD8EF94E21F2FE7F8594E6A0A405DDBC93C4EA54783`
-- 파일 크기: `61,211,875` bytes
-- 체크섬 파일: `SHA256SUMS.txt`
-- 주요 변경사항: [RELEASE_NOTES.md](RELEASE_NOTES.md)
+| 항목 | 내용 |
+| --- | --- |
+| 버전 (안정화 release) | `20261225-v5-release` ([ZIP 다운로드](https://github.com/Team-JHF-Patch/wf3-kr-release/releases/download/20261225-v5-release/wind3-korean-patch-20261225-v5-release.zip)) |
+| 배포 파일 | `wind3-korean-patch-20261225-v5-release.zip` |
+| 파일 크기 | `61,211,875` bytes |
+| SHA-256 | `3E5057F26EEE77286FBE7FD8EF94E21F2FE7F8594E6A0A405DDBC93C4EA54783` |
+| 체크섬 파일 | [`SHA256SUMS.txt`](SHA256SUMS.txt) |
+| 주요 변경사항 | [`RELEASE_NOTES.md`](RELEASE_NOTES.md) |
 
 > 변경 비교 기준은 게시 시점의 직전 latest 안정판 `20261225-v4-release`입니다.
 
@@ -23,55 +48,74 @@ Wind Fantasy 3 비공식 한국어 패치 배포를 위한 저장소입니다.
 4. `WIND3.EXE`가 있는 게임 폴더를 선택하고 `패치 적용`을 실행합니다.
 5. 문제가 생기면 같은 런처의 `원본 복원`으로 되돌립니다.
 
-저해상도 환경에서는 `Wind3 Korean Patch Lite Launcher.exe`를 사용해 패치 적용이 가능합니다.
+> [!TIP]
+> 저해상도 환경에서는 `Wind3 Korean Patch Lite Launcher.exe`로 패치를 적용할 수 있습니다.
 
 ## 런처 주요 기능
 
 ### 런처 메인
-<img width="1004" height="719" alt="image" src="https://github.com/user-attachments/assets/72ee919f-ccaa-45e5-aa2d-9d3a7ebbd36c" />
 
-- 화면 설정 : 해상도, 화면 모드를 변경하는 창을 엽니다.
-- 입력/오토 : 런처에서 편의를 위해 추가된 키 설정을 변경하거나 ON/OFF하는 창을 엽니다.
-- 상태 확인 : 패치의 현재 적용 상태를 확인합니다.
-- 패치 적용 : 현재 버전의 패치를 지정된 게임 폴더에 설치합니다.
-- 원본 복원 : 현재 버전의 패치를 백업된 적용 전 상태로 되돌립니다.
-- 세이브 검사 : 현재 세이브 상태를 검사합니다.
-- 세이브 복구 : 세이브의 데이터를 패치에 적합한 상태로 복구합니다.
-- 세이브 복원 : 세이브를 패치 적용 전 상태로 되돌립니다.
-- 진단 기록 : 로그 및 진단 기록을 기록합니다.
-- 오류 보고 ZIP : 버그리포트를 위해 zip 형태로 로그 파일을 묶습니다.
-- 버전 정보 : 현재 런처의 버전 정보를 확인합니다.
-- 업데이트 : 런처를 최신 버전으로 업데이트합니다.
+<p align="center">
+  <img width="1004" height="719" alt="런처 메인 화면" src="https://github.com/user-attachments/assets/72ee919f-ccaa-45e5-aa2d-9d3a7ebbd36c" />
+</p>
+
+| 기능 | 설명 |
+| --- | --- |
+| 화면 설정 | 해상도와 화면 모드를 설정하는 창을 엽니다. |
+| 입력/오토 | 추가 편의 키 설정을 바꾸거나 켜고 끄는 창을 엽니다. |
+| 상태 확인 | 패치의 현재 적용 상태를 확인합니다. |
+| 패치 적용 | 현재 버전의 패치를 선택한 게임 폴더에 설치합니다. |
+| 원본 복원 | 패치를 적용하기 전 백업 상태로 되돌립니다. |
+| 세이브 검사 | 현재 세이브 상태를 검사합니다. |
+| 세이브 복구 | 세이브 데이터를 패치 환경에 맞게 복구합니다. |
+| 세이브 복원 | 세이브를 패치 적용 전 상태로 되돌립니다. |
+| 진단 기록 | 로그와 진단 정보를 저장합니다. |
+| 오류 보고 ZIP | 버그 제보에 필요한 로그 파일을 ZIP 파일로 묶습니다. |
+| 버전 정보 | 현재 런처의 버전 정보를 확인합니다. |
+| 업데이트 | 런처를 최신 버전으로 업데이트합니다. |
 
 ### 해상도 설정
-<img width="548" height="299" alt="image" src="https://github.com/user-attachments/assets/3f5c770e-8f5e-4884-b3ff-6e8b743d9238" />
 
-- 표시 방식 : 전체 창모드, 독점 전체화면, 창모드를 선택합니다.
-- 전체 창모드 : alt+tab을 해도 창이 내려가면서 화면이 깜빡이지 않습니다. 800x600을 단순 확대하는 방식으로, 화면이 흐리게 보일 수 있습니다.
-- 창모드 : 창모드로 실행합니다. 창/독점 해상도에서 설정한 해상도에 맞춰 창 크기가 바뀝니다.
-- 독점 전체화면 : 일반적인 전체화면 모드입니다. 화면 자체의 해상도를 변경하고 해당 화면은 게임 화면만 표시합니다. ALT+TAB 시 창이 내려가며 해상도가 변경되며 화면이 깜빡일 수 있습니다.
-- 전체화면 배율 (fit) : 전체 창모드에서 화면 가득 채웁니다.
-- 전체화면 배율 (integer) : 화면을 800x600의 정수 배율에 해당하는 크기까지만 확대하고 나머지 영역을 검은색으로 채웁니다. fit 방식에 비해 약간 선명하지만 게임화면 영역이 작아집니다.
-- 자동화 테스트용 마우스 모드 : 개발용 기능으로, 안정성을 위해 켜는 것을 권장하지 않습니다.
+<p align="center">
+  <img width="548" height="299" alt="해상도 설정 화면" src="https://github.com/user-attachments/assets/3f5c770e-8f5e-4884-b3ff-6e8b743d9238" />
+</p>
+
+| 옵션 | 설명 |
+| --- | --- |
+| 표시 방식 | 전체 창모드, 독점 전체화면, 창모드를 선택합니다. |
+| 전체 창모드 | Alt+Tab으로 전환해도 창이 내려가거나 화면이 깜빡이지 않습니다. 800x600 화면을 단순 확대하므로 화면이 흐리게 보일 수 있습니다. |
+| 창모드 | 창모드로 실행하며, 창/독점 해상도 설정에 맞춰 창 크기가 바뀝니다. |
+| 독점 전체화면 | 일반적인 전체화면 모드입니다. 모니터 해상도를 직접 변경해 게임 화면만 표시하며, Alt+Tab으로 전환할 때 창이 내려가고 해상도가 바뀌면서 화면이 깜빡일 수 있습니다. |
+| 전체화면 배율 (fit) | 전체 창모드에서 화면을 가득 채워 표시합니다. |
+| 전체화면 배율 (integer) | 800x600의 정수 배율까지만 확대하고 나머지 영역은 검은색으로 채웁니다. fit 방식보다 다소 선명하지만 게임 화면 영역이 작아집니다. |
+| 자동화 테스트용 마우스 모드 | 개발용 기능입니다. 안정성을 위해 켜지 않는 것을 권장합니다. |
 
 ### 입력/오토 설정
-<img width="548" height="559" alt="image" src="https://github.com/user-attachments/assets/9d3cb7d4-9c89-4dbc-93ee-df1ae65a5de0" />
 
-- 키보드 카메라 조작 사용 : 활성화하면 숫자 키패드 대신 설정한 키를 사용해 인게임 카메라를 조작할 수 있습니다.
-- 자동 기능 사용 : 활성화하면 `/` 키를 눌러서 선택한 캐릭터가 1회 자동으로 행동하게 만들 수 있습니다.
-- 전투 즉시 승리 : 활성화하면 F3 키를 눌러서 현재 전투를 즉시 승리하게 만들 수 있습니다. 개발용 기능입니다.
+<p align="center">
+  <img width="548" height="559" alt="입력/오토 설정 화면" src="https://github.com/user-attachments/assets/9d3cb7d4-9c89-4dbc-93ee-df1ae65a5de0" />
+</p>
+
+| 옵션 | 설명 |
+| --- | --- |
+| 키보드 카메라 조작 사용 | 켜면 숫자 키패드 대신 지정한 키로 게임 내 카메라를 조작할 수 있습니다. |
+| 자동 기능 사용 | 켜면 `/` 키로 선택한 캐릭터가 1회 자동 행동하도록 할 수 있습니다. |
+| 전투 즉시 승리 | 켜면 `F3` 키로 현재 전투를 즉시 승리 처리합니다. 개발용 기능입니다. |
 
 ### WindConfig.exe
-<img width="548" height="299" alt="image" src="https://github.com/user-attachments/assets/35fbbf1c-ca12-4dbe-97c5-c2e0a436bf71" />
 
-- 패치 적용 시 게임의 순정 WindConfig를 대체하는 파일을 설치합니다.
-- 런처에 포함된 것과 동일한 해상도 설정과 입력/오토 설정을 지원합니다.
+<p align="center">
+  <img width="548" height="299" alt="WindConfig.exe 화면" src="https://github.com/user-attachments/assets/35fbbf1c-ca12-4dbe-97c5-c2e0a436bf71" />
+</p>
+
+- 패치를 적용하면 게임의 기본 `WindConfig.exe`를 대체하는 설정 런처가 설치됩니다.
+- 메인 런처와 같은 해상도 설정 및 입력/오토 설정을 지원합니다.
 
 ## 사용 전 주의사항
 
-- 패치 적용 전에는 게임을 완전히 종료해 주세요.
-- 중요한 저장 데이터는 별도로 백업하는 것을 권장합니다.
-- 이 패치는 비공식 개인 한국어 패치이며 모든 PC 환경에서 동일한 동작을 보장하지 않습니다.
+- 패치를 적용하기 전에는 게임을 완전히 종료해 주세요.
+- 중요한 저장 데이터는 미리 백업해 두는 것을 권장합니다.
+- 이 패치는 비공식 한국어 패치이며, 모든 PC 환경에서 동일한 동작을 보장하지 않습니다.
 
 ## 포함하지 않는 것
 
@@ -82,12 +126,21 @@ Wind Fantasy 3 비공식 한국어 패치 배포를 위한 저장소입니다.
 
 ## 라이선스와 권리 고지
 
-- 오픈소스 구성요소 고지는 `THIRD_PARTY_NOTICES.txt`, `licenses/`, `LICENSES.md`를 확인하세요.
-- 원본 게임 및 게임에 포함된 모든 리소스의 권리는 권리자에게 있습니다.
-- 이 저장소는 게임 본편이나 원본 게임 리소스를 포함하지 않습니다. 사용자가 보유한 Steam 버전 게임 위에 적용하여야 합니다.
-- 패치를 적용함으로써 발생하는 문제에 대한 책임은 사용자에게 있습니다.
-- 본 한국어 패치는 비공식 팬 창작물이며, 권리자의 요청이 있을 시 예고 없이 공개 중단될 수 있습니다.
+- 원본 게임과 그 안에 포함된 모든 리소스의 권리는 각 원저작권자에게 있습니다.
+- 이 프로젝트는 비공식 한국어 패치이며, 권리자가 요청하면 예고 없이 공개를 중단할 수 있습니다.
+- 런처·패치 코드, 번역문, 패치 데이터에는 별도 허가가 없는 한 오픈소스 라이선스가 적용되지 않습니다.
+- 패키지에 포함된 서드파티 오픈소스 구성요소와 라이선스 전문은 [`THIRD_PARTY_NOTICES.txt`](THIRD_PARTY_NOTICES.txt), [`licenses/`](licenses/), [`LICENSES.md`](LICENSES.md)에서 확인할 수 있습니다.
+- 패치 사용으로 발생하는 문제의 책임은 사용자에게 있습니다.
 
 ## Contact
 
-- 패치 버그 제보, 개선 의견, 저작권 이슈 제기 등 모든 이슈는 GitHub Issue를 통해 문의 주시면 대응하겠습니다. 이외의 공식 채널은 준비 중입니다.
+- 버그 제보, 개선 의견, 저작권 관련 사항은 GitHub Issue를 통해 문의 주시면 대응하겠습니다. 그 외 공식 채널은 준비 중입니다.
+
+[release-shield]: https://img.shields.io/github/v/release/Team-JHF-Patch/wf3-kr-release?style=flat-square&color=5B5BD6
+[release-url]: https://github.com/Team-JHF-Patch/wf3-kr-release/releases
+[platform-shield]: https://img.shields.io/badge/Windows_%C2%B7_Steam-WF3-1F2937?style=flat-square
+[repo-url]: https://github.com/Team-JHF-Patch/wf3-kr-release
+[notes-shield]: https://img.shields.io/badge/Release_Notes-RELEASE__NOTES.md-2563EB?style=flat-square
+[notes-url]: RELEASE_NOTES.md
+[issues-shield]: https://img.shields.io/badge/Issues-GitHub_Issues-0F766E?style=flat-square
+[issues-url]: https://github.com/Team-JHF-Patch/wf3-kr-release/issues
