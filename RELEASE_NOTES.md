@@ -1,6 +1,11 @@
 # 릴리즈 노트 (20261225-v5-release)
 
-> 다운로드 정보는 최종 빌드 승인 후 확정됩니다.
+## 다운로드
+
+- 배포 파일: `wind3-korean-patch-20261225-v5-release.zip`
+- SHA-256: `3E5057F26EEE77286FBE7FD8EF94E21F2FE7F8594E6A0A405DDBC93C4EA54783`
+- 파일 크기: `61211875` bytes
+- 채널: release
 
 ## 20261225-v4-release 대비 주요 변경사항
 
